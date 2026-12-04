@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>マイポケット Ver.3_AI連携</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ⭐ログイン画面⭐ -->
+     <section id="login-page">
+
+        <h1>マイポケット</h1>
+        <p class="app-version">My Pocket Ver.3</p>
+        <p>あなたの想いを、そっと仕舞う場所。</p>
+
+    <div>
+        <label for="login-id">ログインID</label>
+        <input type="text" id="login-id"
+            placeholder="ログインIDを入力">
+    </div>
+
+    <div>
+        <label for="login-password">パスワード</label>
+        <input type="password" id="login-password"
+            placeholder="パスワードを入力">
+    </div>
+
+        <button id="login-btn">ログイン</button>
+        <p id="login-error"></p>
+
+    </section>
+
+
+
+    <!-- ⭐⭐マイページ⭐⭐ -->
+     <section id="mypage">
+
+        <h1>マイページ</h1>
+        <p>今日の出来事・気持ち・価値観を、マイポケットに仕舞おう。</p>
+
+        <!-- ⭐いまの自分を表示する場所⭐ -->
+        <div id="current-self">
+
+        <h3>いまの自分</h3>
+
+        <h4>いまの自分の強み</h4>
+        <p id="mypage-strengths">まだ保存されていません。</p>
+
+        <h4>いまの自分の価値観・大事にしていること</h4>
+        <p id="mypage-values">まだ保存されていません。</p>
+
+        <h4>いまの自分から未来に向けたスローガン（個人パーパス）</h4>
+        <p id="mypage-purposes">まだ保存されていません。</p>
+
+        </div>
+
+        <!-- ⭐仕舞う⭐ -->
+        <button id="go-input-btn" class="menu-btn">
+            <span class="menu-title">仕舞う</span>
+            <span class="menu-description">
+                今日の気持ちをポケットに仕舞う
+            </span>
+        </button>
+
+        <!-- ⭐取り出す⭐ -->
+        <button id="go-records-btn" class="menu-btn">
+            <span class="menu-title">取り出す</span>
+            <span class="menu-description">
+                ポケットの中を見る
+            </span>
+        </button>
+
+        <!-- ⭐自分を知る⭐ -->
+        <button id="go-analysis-btn" class="menu-btn">
+            <span class="menu-title">自分を知る</span>
+            <span class="menu-description">
+                自分を客観的に捉える
+            </span>
+        </button>
+
+        <button id="logout-btn">ログアウト</button>
+
+     </section>
+
+
+    <!-- ⭐⭐⭐入力画面⭐⭐⭐ -->
+<section id="input-page">
+
+    <h2>今日の気持ちをポケットに仕舞う</h2>
+    <p>いまの気持ちに目を向けてみよう。</p>
+
+    <p class="input-guide">
+        すべての質問に答えなくても大丈夫。
+        書きたいことから仕舞ってみよう。
+    </p>
+
+    <!-- 質問① -->
+    <div class="question-box">
+
+        <span class="question-number">QUESTION 01</span>
+
+        <label for="event">
+            今日はどんなことがあった？
+        </label>
+
+        <textarea id="event" class="answer-box"
+            placeholder="今日、心に残った出来事は？"></textarea>
+
+    </div>
+
+    <!-- 質問② -->
+    <div class="question-box">
+
+        <span class="question-number">QUESTION 02</span>
+
+        <label for="emotion">
+            そのとき、どんな気持ちだった？
+        </label>
+
+        <textarea id="emotion" class="answer-box"
+            placeholder="嬉しい、楽しい、悔しい…"></textarea>
+
+    </div>
+
+    <!-- 質問③ -->
+    <div class="question-box">
+
+        <span class="question-number">QUESTION 03</span>
+
+        <label for="reason">
+            どうして、そう感じたんだろう？
+        </label>
+
+        <textarea id="reason" class="answer-box"
+            placeholder="その気持ちが生まれた理由は？"></textarea>
+
+    </div>
+
+    <!-- 質問④ -->
+    <div class="question-box">
+
+        <span class="question-number">QUESTION 04</span>
+
+        <label for="value">
+            自分にとって、大切だったことは？
+        </label>
+
+        <textarea id="value" class="answer-box"
+            placeholder="大切にしたかった想いや考え方は？"></textarea>
+
+    </div>
+
+    <button id="save-btn">ポケットに仕舞う</button>
+
+    <button id="input-back-btn">マイページに戻る</button>
+
+</section>
+
+
+    <!-- ⭐⭐⭐⭐記録/閲覧画面⭐⭐⭐⭐ -->
+     <section id="records-page">
+        <h2>ポケットの中を見る</h2>
+        <p>これまでの自分の気持ち・価値観を振返ろう</p>
+
+        <button id="records-back-btn">マイページに戻る</button>
+
+        <!-- 保存されたデータを表示する場所 -->
+         <div id="records-list"></div>
+       
+     </section>
+
+    <!-- ⭐AI分析画面⭐ -->
+    <section id="analysis-page">
+
+    <h2>自分を客観的に捉える</h2>
+
+    <p>これまでのマイピースから、今の自分を見つめてみよう。</p>
+
+    <button id="analysis-back-btn">
+        マイページに戻る
+    </button>
+
+    <!-- ⭐AI分析を実行するエリア⭐ -->
+    <div class="analysis-summary">
+
+        <p class="piece-count-label">
+            蓄積したマイピース
+        </p>
+
+        <p class="piece-count-display">
+            <span id="piece-count">0</span>件
+        </p>
+
+        <button id="analyze-btn">
+            今の自分を客観的に捉える
+        </button>
+
+        <!-- ⭐AI分析の処理状況を表示する⭐ -->
+        <p id="analysis-status" data-state="info" role="status">
+            分析を始めると、ここに進み具合が表示されます。
+        </p>
+
+        </div>
+
+    <!-- ⭐AI分析についての案内⭐ -->
+    <p class="analysis-guide">
+        AIが提案する言葉は、自分を知るためのヒントです。
+        自分にしっくりくる言葉を選び、
+        必要に応じて書き換えてみよう。
+    </p>
+
+    <!-- ⭐AIの分析結果を表示する場所⭐ -->
+    <div id="analysis-results">
+
+        <!-- 強み -->
+        <div class="analysis-group">
+
+            <span class="analysis-number">
+                MY SELF 01
+            </span>
+
+            <h3>強み</h3>
+
+            <div id="strengths-list"></div>
+
+        </div>
+
+        <!-- 価値観 -->
+        <div class="analysis-group">
+
+            <span class="analysis-number">
+                MY SELF 02
+            </span>
+
+            <h3>価値観・大事にしていること</h3>
+
+            <div id="values-list"></div>
+
+        </div>
+
+        <!-- 個人パーパス -->
+        <div class="analysis-group">
+
+            <span class="analysis-number">
+                MY SELF 03
+            </span>
+
+            <h3>未来に向けたスローガン（個人パーパス）</h3>
+
+            <div id="purposes-list"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <script src="js/jquery-2.1.3.min.js"></script>
+    <script type="module" src="js/app.js"></script>
+
+</body>
+</html>

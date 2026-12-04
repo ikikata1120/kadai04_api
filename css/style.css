@@ -1,0 +1,830 @@
+/* 画面全体のデザイン */
+body{
+    margin: 0;
+    background-color: #f3d2b5;
+    color: #333333;
+    font-family: "Noto Sans JP","Yu Gothic",sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* 各画面の共通デザイン */
+section{
+    box-sizing: border-box;
+    width: calc(100% - 32px);
+    max-width: 800px;
+    margin: 32px auto;
+    padding: 32px;
+    background-color: #FFFFFF;
+    border: 1px solid #E6EAE5;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(45, 65, 55, 0.06);
+}
+
+/* ボタンの共通デザイン */
+button {
+    background-color: #B9E3F0;
+    color: #333333;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 24px;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.5;
+    min-height: 48px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* マウスを乗せたときのデザイン */
+button:hover {
+    background-color: #92CFE3;
+}
+
+/* ボタンが押せないときのデザイン */
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* キーボード操作時のデザイン */
+button:focus-visible {
+    outline: 3px solid #397E98;
+    outline-offset: 3px;
+}
+
+
+
+/* ⭐入力画面のデザイン⭐ */
+
+/* タイトル */
+#input-page h2 {
+    text-align: center;
+    font-size: 26px;
+}
+
+/* 説明文 */
+#input-page > p {
+    text-align: center;
+    font-size: 18px;
+}
+
+/* 入力についての案内 */
+#input-page .input-guide {
+    background-color: #FFF5EB;
+    border-radius: 10px;
+    padding: 16px;
+    margin: 24px 0 32px;
+    font-size: 15px;
+    text-align: left;
+}
+
+/* 質問ごとの余白 */
+.question-box {
+    margin-bottom: 28px;
+}
+
+/* 質問番号 */
+.question-number {
+    display: block;
+    color: #527684;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+}
+
+/* 質問文 */
+#input-page label {
+    display: block;
+    margin-bottom: 12px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* 回答の入力欄 */
+.answer-box {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 110px;
+    padding: 14px;
+    border: 1px solid #D5DFE3;
+    border-radius: 10px;
+    font: inherit;
+    resize: vertical;
+    background-color: #FFFFFF;
+}
+
+/* 入力欄に表示される案内文 */
+.answer-box::placeholder {
+    color: #888888;
+    font-size: 16px;
+}
+
+/* 入力欄を選択したとき */
+.answer-box:focus {
+    border-color: #397E98;
+    outline: 2px solid #B9E3F0;
+}
+
+/* 保存ボタン */
+#save-btn {
+    display: block;
+    width: 100%;
+    margin-top: 32px;
+    margin-bottom: 12px;
+}
+
+
+/* ⭐記録・閲覧画面のデザイン⭐ */
+
+/* タイトル */
+#records-page h2 {
+    text-align: center;
+    font-size: 26px;
+}
+
+/* 説明文 */
+#records-page > p {
+    text-align: center;
+    font-size: 18px;
+}
+
+/* 記録一覧 */
+#records-list {
+    margin-top: 24px;
+}
+
+/* 記録カード全体 */
+.record-card {
+    background-color: #F6FAFB;
+    border: 1px solid #B5D9E6;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+/* 記録日時 */
+.record-card h3 {
+    color: #527684;
+    margin-top: 0;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #B5D9E6;
+    font-size: 15px;
+}
+
+/* 各記録項目 */
+.record-item {
+    margin-top: 20px;
+}
+
+/* 項目名 */
+.record-item h4 {
+    color: #527684;
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 6px;
+}
+
+/* 本人が記録した文章 */
+.record-item p {
+    color: #333333;
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+
+/* ⭐ログイン画面全体⭐ */
+#login-page {
+    max-width: 480px;
+}
+
+/* ログイン画面のタイトル */
+#login-page h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+
+/* ログイン画面の説明文 */
+#login-page > p {
+    text-align: center;
+    font-size: 18px;
+}
+
+/* バージョン表記 */
+#login-page .app-version {
+    color: #668C99;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+/* ログインエラーメッセージ */
+#login-error {
+    color: #B54A3A;
+    font-weight: bold;
+}
+
+/* 入力欄ごとの余白 */
+#login-page > div {
+    margin-bottom: 20px;
+}
+
+/* ID・パスワードのラベル */
+#login-page label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* ID・パスワードの入力欄 */
+#login-page input {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #DDDDDD;
+    border-radius: 10px;
+    font: inherit;
+}
+
+/* ログインボタン */
+#login-btn {
+    width: 100%;
+}
+
+
+/* マイページのタイトルと説明 */
+#mypage h1,
+#mypage h2 {
+    text-align: center;
+}
+
+/* マイページ直下の説明文 */
+#mypage > p {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 24px;
+}
+
+/* メインメニューボタン */
+.menu-btn {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 20px;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+/* メニューのタイトル */
+.menu-title {
+    display: block;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* メニューの説明文 */
+.menu-description {
+    display: block;
+    font-size: 14px;
+    font-weight: normal;
+    margin-top: 4px;
+}
+
+
+/* ログアウトボタン */
+#logout-btn {
+    display: block;
+    margin: 24px 0 0 auto;
+    padding: 10px 20px;
+    background-color: #EFF6F8;
+    font-size: 18px;
+}
+
+/* ログアウトボタンにマウスを乗せたとき */
+#logout-btn:hover {
+    background-color: #DCEEF3;
+}
+
+
+
+
+
+
+/* 記録の削除ボタン */
+.delete-btn {
+    display: block;
+    margin: 24px 0 0 auto;
+    padding: 8px 16px;
+    background-color: transparent;
+    color: #A65D45;
+    border: 1px solid #D9B8AA;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+/* マウスを乗せたとき */
+.delete-btn:hover {
+    background-color: #FBEDE7;
+}
+
+/* ⭐マイページ：いまの自分⭐ */
+
+#current-self {
+    background-color: #E9F4F8;
+    border: 1px solid #B5D9E6;
+    border-radius: 16px;
+    padding: 24px;
+    margin: 24px 0 32px;
+}
+
+/* いまの自分のタイトル */
+#current-self h3 {
+    text-align: center;
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+/* 強み・価値観・個人パーパスの見出し */
+#current-self h4 {
+    color: #527684;
+    font-size: 15px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+/* 本人が保存した言葉 */
+#current-self p {
+    text-align: left;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-top: 0;
+    margin-bottom: 16px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #B5D9E6;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+
+/* 最後の文章の下には区切り線を表示しない */
+#current-self p:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+/* ⭐AI分析画面のデザイン⭐ */
+
+/* AI候補の選択肢 */
+#strengths-list label,
+#values-list label,
+#purposes-list label {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px;
+    margin-bottom: 10px;
+    border: 1px solid #DDDDDD;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* 選択肢にマウスを乗せたとき */
+#strengths-list label:hover,
+#values-list label:hover,
+#purposes-list label:hover {
+    background-color: #E9F4F8;
+}
+
+/* ラジオボタンのデザイン */
+#analysis-results input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    margin-top: 6px;
+    flex-shrink: 0;
+    accent-color: #397E98;
+    cursor: pointer;
+}
+
+/* 選択された候補の背景色 */
+#analysis-results label:has(input:checked) {
+    background-color: #E9F4F8;
+    border-color: #72BED6;
+}
+
+/* 編集欄全体 */
+.analysis-edit-box {
+    background-color: #F6FAFB;
+    border: 1px solid #B5D9E6;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+/* 編集欄の説明文 */
+.analysis-edit-box p {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+/* 文章を編集する入力欄 */
+.analysis-edit {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 120px;
+    padding: 12px;
+    border: 1px solid #DDDDDD;
+    border-radius: 10px;
+    font: inherit;
+    resize: vertical;
+}
+
+/* 保存ボタン */
+.message-save-btn {
+    display: block;
+    width: 100%;
+    margin-top: 16px;
+}
+
+/* 保存済みメッセージの表示欄 */
+.saved-message-box {
+    background-color: #E9F4F8;
+    border: 1px solid #B5D9E6;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 16px 0 24px;
+}
+
+/* 保存済みメッセージの見出し */
+.saved-message-box h4 {
+    color: #527684;
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+/* 保存済みメッセージの本文 */
+.saved-message-text {
+    color: #333333;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    margin: 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* 編集ボタン */
+.message-edit-btn {
+    display: block;
+    margin: 16px 0 0 auto;
+    font-size: 16px;
+}
+
+
+/* ⭐マイページに戻るボタン⭐ */
+
+#input-back-btn,
+#records-back-btn,
+#analysis-back-btn {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: 16px;
+    margin-bottom: 24px;
+    background-color: #EFF6F8;
+    color: #527684;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+/* マウスを乗せたとき */
+#input-back-btn:hover,
+#records-back-btn:hover,
+#analysis-back-btn:hover {
+    background-color: #DCEEF3;
+}
+
+/* ⭐AI分析画面の構成・配置⭐ */
+
+/* AI分析画面のタイトル */
+#analysis-page h2 {
+    text-align: center;
+    font-size: 26px;
+}
+
+/* AI分析画面の説明文 */
+#analysis-page > p {
+    text-align: center;
+    font-size: 18px;
+}
+
+/* AI分析を実行するエリア */
+.analysis-summary {
+    background-color: #FFF5EB;
+    border-radius: 16px;
+    padding: 24px;
+    margin: 24px 0;
+    text-align: center;
+}
+
+/* マイピースの件数の見出し */
+.piece-count-label {
+    color: #85664E;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* マイピースの件数 */
+.piece-count-display {
+    margin: 4px 0 20px;
+    font-size: 18px;
+}
+
+/* 件数の数字 */
+#piece-count {
+    font-size: 36px;
+    font-weight: bold;
+    margin-right: 6px;
+}
+
+/* AI分析ボタン */
+#analyze-btn {
+    display: block;
+    width: 100%;
+}
+
+/* AI分析についての案内 */
+#analysis-page .analysis-guide {
+    color: #527684;
+    font-size: 15px;
+    text-align: left;
+    line-height: 1.8;
+    margin: 24px 0;
+}
+
+/* 分析結果全体 */
+#analysis-results {
+    margin-top: 24px;
+}
+
+/* 強み・価値観・個人パーパスのカード */
+.analysis-group {
+    background-color: #FFFFFF;
+    border: 1px solid #D5DFE3;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+/* 分析項目の番号 */
+.analysis-number {
+    display: block;
+    color: #527684;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+}
+
+/* 分析項目のタイトル */
+.analysis-group h3 {
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* AI候補の文章が長い場合の折り返し */
+.analysis-candidate span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* ⭐AI分析の処理状況⭐ */
+
+#analysis-status {
+    padding: 14px 16px;
+    margin: 16px 0 0;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: left;
+}
+
+/* 通常時・分析中 */
+#analysis-status[data-state="info"] {
+    background-color: #E9F4F8;
+    color: #527684;
+}
+
+/* 混雑・再試行中 */
+#analysis-status[data-state="retry"] {
+    background-color: #FFF0D9;
+    color: #85664E;
+}
+
+/* 分析成功 */
+#analysis-status[data-state="success"] {
+    background-color: #EAF4ED;
+    color: #416C51;
+}
+
+/* 分析失敗 */
+#analysis-status[data-state="error"] {
+    background-color: #FBEDE7;
+    color: #A65D45;
+}
+
+
+/* ⭐AI分析・保存中の操作制限⭐ */
+
+#analysis-results[inert] {
+    opacity: 0.7;
+}
+
+/* ⭐スマートフォン対応⭐ */
+
+@media screen and (max-width: 600px) {
+
+    /* 画面全体の文字サイズ */
+    body {
+        font-size: 16px;
+    }
+
+    /* 白い画面全体 */
+    section {
+        width: calc(100% - 24px);
+        margin: 16px auto;
+        padding: 24px 20px;
+        border-radius: 16px;
+    }
+
+    /* 各画面のタイトル */
+    section h1,
+    #login-page h1 {
+        font-size: 28px;
+    }
+
+    #input-page h2,
+    #records-page h2,
+    #analysis-page h2 {
+        font-size: 22px;
+        line-height: 1.5;
+    }
+
+    /* 各画面の説明文 */
+    #login-page > p,
+    #mypage > p,
+    #input-page > p,
+    #records-page > p,
+    #analysis-page > p {
+        font-size: 16px;
+    }
+
+    /* ボタンの共通デザイン */
+    button {
+        box-sizing: border-box;
+        max-width: 100%;
+        font-size: 16px;
+        padding: 12px 16px;
+        min-height: 48px;
+        overflow-wrap: anywhere;
+    }
+
+    /* マイページのメニューボタン */
+    .menu-btn {
+        padding: 16px;
+    }
+
+    .menu-title {
+        font-size: 20px;
+    }
+
+    .menu-description {
+        font-size: 13px;
+    }
+
+    /* マイページ：いまの自分 */
+    #current-self {
+        padding: 16px;
+        margin: 24px 0;
+    }
+
+    #current-self h3 {
+        font-size: 22px;
+    }
+
+    #current-self h4 {
+        font-size: 14px;
+    }
+
+    #current-self p {
+        font-size: 16px;
+    }
+
+    /* 入力画面 */
+    #input-page label {
+        font-size: 16px;
+    }
+
+    .question-box {
+        margin-bottom: 24px;
+    }
+
+    .answer-box {
+        min-height: 100px;
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    /* 記録カード */
+    .record-card {
+        padding: 16px;
+        margin-bottom: 20px;
+    }
+
+    .record-item p {
+        font-size: 16px;
+    }
+
+    /* AI分析の実行エリア */
+    .analysis-summary {
+        padding: 16px;
+    }
+
+    #piece-count {
+        font-size: 32px;
+    }
+
+    /* AI分析結果のカード */
+    .analysis-group {
+        padding: 16px;
+        margin-bottom: 20px;
+    }
+
+    .analysis-group h3 {
+        font-size: 18px;
+    }
+
+    /* AI候補の選択肢 */
+    #strengths-list label,
+    #values-list label,
+    #purposes-list label {
+        padding: 12px;
+        gap: 8px;
+        font-size: 16px;
+    }
+
+    /* 長い候補文章の折り返し */
+    #analysis-results label span {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    /* 自分の言葉への編集欄 */
+    .analysis-edit-box {
+        padding: 14px;
+    }
+
+    .analysis-edit {
+        font-size: 16px;
+        min-height: 120px;
+    }
+
+    /* 保存済みメッセージ */
+    .saved-message-box {
+        padding: 14px;
+        margin-bottom: 8px;
+    }
+
+    .saved-message-box h4 {
+        font-size: 14px;
+    }
+
+    .saved-message-text {
+        font-size: 16px;
+    }
+
+    /* AI分析の処理状況 */
+    #analysis-status {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+}
